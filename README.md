@@ -22,9 +22,7 @@
 
 📦 **[YouLord/twitch-github-hub](https://github.com/YouLord/twitch-github-hub)** · ⭐ 1 · 🍴 0 · 🐞 0 issues · 🔀 0 PR · JavaScript
 
-📊 За 24 ч: **1** коммитов, **+11 / −19** строк · последний коммит 22 ч назад
-
-`github-actions[bot]: chore(readme): обновление live-статуса Twitch [skip ci]`
+📊 За 24 ч: **0** коммитов, **+0 / −0** строк
 
 <!-- TWITCH:END -->
 
