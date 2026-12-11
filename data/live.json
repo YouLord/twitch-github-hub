@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:38:06.095Z",
+  "updatedAt": "2026-12-11T03:51:35.887Z",
   "demo": false,
   "channel": null,
   "repo": {
@@ -9,23 +9,23 @@
       "windowHours": 24,
       "commits": 1,
       "additions": 11,
-      "deletions": 11,
+      "deletions": 19,
       "latestCommit": {
-        "sha": "f78a652dd0802f55315226617569f98794692fee",
+        "sha": "77c2bab29f842a562b04b55e0427e12dabe8cb44",
         "message": "chore(readme): обновление live-статуса Twitch [skip ci]",
         "author": "github-actions[bot]",
         "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "date": "2026-12-09T22:22:42Z",
-        "url": "https://github.com/YouLord/twitch-github-hub/commit/f78a652dd0802f55315226617569f98794692fee"
+        "date": "2026-12-10T10:38:06Z",
+        "url": "https://github.com/YouLord/twitch-github-hub/commit/77c2bab29f842a562b04b55e0427e12dabe8cb44"
       },
       "recent": [
         {
-          "sha": "f78a652dd0802f55315226617569f98794692fee",
+          "sha": "77c2bab29f842a562b04b55e0427e12dabe8cb44",
           "message": "chore(readme): обновление live-статуса Twitch [skip ci]",
           "author": "github-actions[bot]",
           "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-          "date": "2026-12-09T22:22:42Z",
-          "url": "https://github.com/YouLord/twitch-github-hub/commit/f78a652dd0802f55315226617569f98794692fee"
+          "date": "2026-12-10T10:38:06Z",
+          "url": "https://github.com/YouLord/twitch-github-hub/commit/77c2bab29f842a562b04b55e0427e12dabe8cb44"
         }
       ]
     }
