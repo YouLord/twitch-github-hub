@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:29:24.052Z",
+  "updatedAt": "2026-12-24T16:47:14.488Z",
   "demo": false,
   "channel": null,
   "repo": {
@@ -11,14 +11,22 @@
       "additions": 57,
       "deletions": 57,
       "latestCommit": {
-        "sha": "a1597f68f73fb0084b63383c441f215c5d5a3425",
+        "sha": "b806338e9eca01420b35747677125d76799cf922",
         "message": "chore(readme): обновление live-статуса Twitch [skip ci]",
         "author": "github-actions[bot]",
         "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "date": "2026-12-24T02:44:21Z",
-        "url": "https://github.com/YouLord/twitch-github-hub/commit/a1597f68f73fb0084b63383c441f215c5d5a3425"
+        "date": "2026-12-24T09:29:24Z",
+        "url": "https://github.com/YouLord/twitch-github-hub/commit/b806338e9eca01420b35747677125d76799cf922"
       },
       "recent": [
+        {
+          "sha": "b806338e9eca01420b35747677125d76799cf922",
+          "message": "chore(readme): обновление live-статуса Twitch [skip ci]",
+          "author": "github-actions[bot]",
+          "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+          "date": "2026-12-24T09:29:24Z",
+          "url": "https://github.com/YouLord/twitch-github-hub/commit/b806338e9eca01420b35747677125d76799cf922"
+        },
         {
           "sha": "a1597f68f73fb0084b63383c441f215c5d5a3425",
           "message": "chore(readme): обновление live-статуса Twitch [skip ci]",
@@ -42,14 +50,6 @@
           "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
           "date": "2026-12-23T17:38:09Z",
           "url": "https://github.com/YouLord/twitch-github-hub/commit/e212d21715dc7d0d2ade0f00eff83beddbb4aec0"
-        },
-        {
-          "sha": "9b48692904b6c3a01a0098475278d07b1129f3db",
-          "message": "chore(readme): обновление live-статуса Twitch [skip ci]",
-          "author": "github-actions[bot]",
-          "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-          "date": "2026-12-23T10:46:32Z",
-          "url": "https://github.com/YouLord/twitch-github-hub/commit/9b48692904b6c3a01a0098475278d07b1129f3db"
         }
       ]
     }
