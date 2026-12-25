@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:36:12.229Z",
+  "updatedAt": "2026-12-25T15:57:50.468Z",
   "demo": false,
   "channel": null,
   "repo": {
@@ -8,17 +8,25 @@
     "activity": {
       "windowHours": 24,
       "commits": 4,
-      "additions": 55,
-      "deletions": 55,
+      "additions": 53,
+      "deletions": 53,
       "latestCommit": {
-        "sha": "70c80c6ed53366ca51e2d63dffe228b72d4a805f",
+        "sha": "77d1777b8e57ff2c421daa9082e62463a1a8d1f7",
         "message": "chore(readme): обновление live-статуса Twitch [skip ci]",
         "author": "github-actions[bot]",
         "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "date": "2026-12-25T01:51:09Z",
-        "url": "https://github.com/YouLord/twitch-github-hub/commit/70c80c6ed53366ca51e2d63dffe228b72d4a805f"
+        "date": "2026-12-25T08:36:12Z",
+        "url": "https://github.com/YouLord/twitch-github-hub/commit/77d1777b8e57ff2c421daa9082e62463a1a8d1f7"
       },
       "recent": [
+        {
+          "sha": "77d1777b8e57ff2c421daa9082e62463a1a8d1f7",
+          "message": "chore(readme): обновление live-статуса Twitch [skip ci]",
+          "author": "github-actions[bot]",
+          "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+          "date": "2026-12-25T08:36:12Z",
+          "url": "https://github.com/YouLord/twitch-github-hub/commit/77d1777b8e57ff2c421daa9082e62463a1a8d1f7"
+        },
         {
           "sha": "70c80c6ed53366ca51e2d63dffe228b72d4a805f",
           "message": "chore(readme): обновление live-статуса Twitch [skip ci]",
@@ -42,14 +50,6 @@
           "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
           "date": "2026-12-24T16:47:14Z",
           "url": "https://github.com/YouLord/twitch-github-hub/commit/9eaf45de85f7197479311571b0b4dfaaae090cb0"
-        },
-        {
-          "sha": "b806338e9eca01420b35747677125d76799cf922",
-          "message": "chore(readme): обновление live-статуса Twitch [skip ci]",
-          "author": "github-actions[bot]",
-          "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-          "date": "2026-12-24T09:29:24Z",
-          "url": "https://github.com/YouLord/twitch-github-hub/commit/b806338e9eca01420b35747677125d76799cf922"
         }
       ]
     }
