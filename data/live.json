@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:22:11.537Z",
+  "updatedAt": "2026-12-29T04:19:42.650Z",
   "demo": false,
   "channel": null,
   "repo": {
@@ -7,18 +7,26 @@
     "stars": 1,
     "activity": {
       "windowHours": 24,
-      "commits": 3,
-      "additions": 40,
-      "deletions": 40,
+      "commits": 2,
+      "additions": 29,
+      "deletions": 37,
       "latestCommit": {
-        "sha": "2d0c77901a823c9e6a5137e55d1d6a791aec0d3a",
+        "sha": "3590bf6f3be34d7dfec126310c5a543a46c9fd4b",
         "message": "chore(readme): обновление live-статуса Twitch [skip ci]",
         "author": "github-actions[bot]",
         "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-        "date": "2026-12-28T12:07:54Z",
-        "url": "https://github.com/YouLord/twitch-github-hub/commit/2d0c77901a823c9e6a5137e55d1d6a791aec0d3a"
+        "date": "2026-12-28T22:22:11Z",
+        "url": "https://github.com/YouLord/twitch-github-hub/commit/3590bf6f3be34d7dfec126310c5a543a46c9fd4b"
       },
       "recent": [
+        {
+          "sha": "3590bf6f3be34d7dfec126310c5a543a46c9fd4b",
+          "message": "chore(readme): обновление live-статуса Twitch [skip ci]",
+          "author": "github-actions[bot]",
+          "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
+          "date": "2026-12-28T22:22:11Z",
+          "url": "https://github.com/YouLord/twitch-github-hub/commit/3590bf6f3be34d7dfec126310c5a543a46c9fd4b"
+        },
         {
           "sha": "2d0c77901a823c9e6a5137e55d1d6a791aec0d3a",
           "message": "chore(readme): обновление live-статуса Twitch [skip ci]",
@@ -26,22 +34,6 @@
           "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
           "date": "2026-12-28T12:07:54Z",
           "url": "https://github.com/YouLord/twitch-github-hub/commit/2d0c77901a823c9e6a5137e55d1d6a791aec0d3a"
-        },
-        {
-          "sha": "4a78d8820e78eefa531a963e88106acc49b9d82b",
-          "message": "chore(readme): обновление live-статуса Twitch [skip ci]",
-          "author": "github-actions[bot]",
-          "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-          "date": "2026-12-28T03:25:37Z",
-          "url": "https://github.com/YouLord/twitch-github-hub/commit/4a78d8820e78eefa531a963e88106acc49b9d82b"
-        },
-        {
-          "sha": "864473041d530355ddf214f644e5909f406212a3",
-          "message": "chore(readme): обновление live-статуса Twitch [skip ci]",
-          "author": "github-actions[bot]",
-          "avatar": "https://avatars.githubusercontent.com/in/15368?v=4",
-          "date": "2026-12-27T23:41:05Z",
-          "url": "https://github.com/YouLord/twitch-github-hub/commit/864473041d530355ddf214f644e5909f406212a3"
         }
       ]
     }
